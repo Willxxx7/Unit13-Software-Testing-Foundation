@@ -1,0 +1,14 @@
+UNIT 13 FOUNDATION — PRACTICAL WORKBOOK
+
+1. Open this folder in VS Code. Run python quickshop_v1.py. Read requirements.txt. Record the version and environment.
+2. Open Testing_Workbook.xlsx. Before testing, write your own test IDs, requirement IDs, titles, steps, inputs, expected outcomes and importance. Select suitable methods and explain why in your report.
+3. Unit: install pytest (python -m pip install pytest), run python -m pytest -q test_demo.py. Add your own tests of calculate(). Save terminal evidence.
+4. Functional: test individual controls and calculations. Include normal, boundary and erroneous inputs.
+5. System: test complete workflows, including reset and repeated purchases.
+6. Acceptance: test against the client requirements. Record comments explaining outcomes; ask a peer acting as client to review the results.
+7. Regression: repeat relevant V1 tests on the second version supplied by your lecturer. Keep V1 results unchanged; record V2 results in the regression sheet.
+8. Record actual results only after running tests. Use Pass, Fail, Skipped or Not run; explain skipped tests. Save evidence with test IDs.
+9. Record defects with reproduction steps, expected and actual results, severity and version. Add new test cases for unexpected defects.
+10. Review the dashboard. Explain pass/fail/skip counts, compare methods and versions, and justify improvements to the test plan. Present results to a development team member.
+
+Submission checklist: tested source code and versions; client requirements; justification of selected methods; five completed test tables; dashboard; defect register; evidence files; written evaluation and test plan improvements; presentation evidence. Five tables are a classroom target, not an official Pearson minimum. Follow your approved assignment brief.
