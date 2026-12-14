@@ -45,6 +45,7 @@ def launch():
 def run_tests():
     global busy
     busy=True
+    selected = 'student/test_full_demo.py' if mode.get() == 'Full demonstration' else 'student/test_demo.py'
     run_button.config(state='disabled')
     export_button.config(state='disabled')
     refresh_button.config(state='disabled')
@@ -52,7 +53,7 @@ def run_tests():
     def worker():
         try:
             REPORT.unlink(missing_ok=True)
-            p=subprocess.run([sys.executable,'-m','pytest','-v','student/test_demo.py','--junitxml=results.xml'],cwd=ROOT,capture_output=True,text=True,encoding='utf-8',errors='replace')
+            p=subprocess.run([sys.executable,'-m','pytest','-v',selected,'--junitxml=results.xml'],cwd=ROOT,capture_output=True,text=True,encoding='utf-8',errors='replace')
             (ROOT/'test-output.txt').write_text(p.stdout+p.stderr,encoding='utf-8')
             jobs.put(('test',f'pytest exit code {p.returncode}. Full log: test-output.txt'))
         except Exception as e: jobs.put(('test',str(e)))
@@ -70,6 +71,9 @@ def export():
             jobs.put(('export' if p.returncode==0 else 'error',p.stdout.strip() if p.returncode==0 else p.stderr or p.stdout))
         except Exception as e: jobs.put(('error',str(e)))
     threading.Thread(target=worker,daemon=True).start()
+mode=tk.StringVar(value='Full demonstration')
+ttk.Label(nav,text='Choose test suite').pack(pady=(5,0))
+ttk.Combobox(nav,textvariable=mode,values=['Basic demonstration','Full demonstration'],state='readonly',width=21).pack(padx=10,pady=8)
 action('1. Launch QuickShop',launch)
 run_button=action('2. Run automated tests',run_tests)
 export_button=action('3. Export and open Excel',export)
