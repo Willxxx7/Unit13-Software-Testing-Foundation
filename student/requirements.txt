@@ -1,0 +1,8 @@
+REQ-01 Select one of four products: Keyboard £25, Mouse £15, Monitor £125, Headphones £40.
+REQ-02 Enter a quantity.
+REQ-03 Accept only whole-number quantities 1–10 inclusive.
+REQ-04 Subtotal = price × quantity.
+REQ-05 Subtotals of £100 or more receive 10% discount.
+REQ-06 Display subtotal, discount and final total to two decimal places.
+REQ-07 Invalid inputs display an error.
+REQ-08 Reset restores Keyboard, quantity 1 and Ready message.
