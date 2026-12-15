@@ -3,3 +3,8 @@ __pycache__/
 .venv/
 ~$*.xlsx
 ~$*.pptx
+
+local_evidence/
+results.xml
+test-output.txt
+Automated_Results*.xlsx
