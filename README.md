@@ -1,3 +1,7 @@
+# Start here — [How to run QuickShop V3](HOW_TO_RUN.md)
+
+New students: follow the step-by-step guide above for installation, launching, test tables, XML import and Excel export.
+
 # Unit 13 Software Testing — Foundation Edition
 
 Beginner-friendly BTEC Level 3 practical laboratory using QuickShop, Python, Tkinter and Excel.
